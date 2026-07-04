@@ -1,12 +1,12 @@
-# Backend & Systems Engineer | AI Systems | FastAPI | PostgreSQL | Agent Infrastructure
+# Backend & Systems Engineer | AI Systems | Defensive Security | Agent Infrastructure
 
-I build automation pipelines, agent harnesses, and local-first systems where humans stay in the loop—inspectable context, explicit gates, and production-shaped backends (FastAPI, PostgreSQL, Docker, observability).
+I build automation pipelines, agent harnesses, defensive security platforms, and local-first systems where humans stay in the loop—inspectable context, explicit gates, blue-team orchestration, and production-shaped backends (FastAPI, PostgreSQL, Docker, observability).
 
 ## Problem → Solution → Impact
 
-- **Problem:** Agent workflows lose intent across sessions; untrusted content reaches LLMs; production ops lack inspectable, human-gated context.
-- **Solution:** **Guard–Guide–Build** — SCP (input safety), OpenHarness (handoffs + gates), OpenGrimoire (context graph), plus production platform (CaptionPipeline / Platform API).
-- **Impact:** CaptionPipeline (as-of **2025-12**): **256+** caption files, **330+** content hours, **<1%** errors across **9** production feeds ([case study](https://github.com/ManintheCrowds/media-ops-platform/blob/main/docs/portfolio/README.md)); SCP (as-of **2026-06**): **16/16** promptfoo tier probes (OWASP LLM01/LLM06); OpenHarness (as-of **2026-06**): harness pin-able by commit SHA, autoresearch Tier B **5/5** on foam-pkm + frontend-a2ui skills.
+- **Problem:** Agent workflows lose intent across sessions; untrusted content reaches LLMs; autonomous AI attackers evade traditional defenses; production ops lack inspectable, human-gated context.
+- **Solution:** **Guard–Guide–Defend–Build** — SCP (input safety), OpenHarness (handoffs + gates), T3MP3ST_BLU3H4T (autonomous blue team), OpenGrimoire (context graph), plus production platform (CaptionPipeline / Platform API).
+- **Impact:** CaptionPipeline (as-of **2025-12**): **256+** caption files, **330+** content hours, **<1%** errors across **9** production feeds ([case study](https://github.com/ManintheCrowds/media-ops-platform/blob/main/docs/portfolio/README.md)); SCP (as-of **2026-06**): **16/16** promptfoo tier probes (OWASP LLM01/LLM06); OpenHarness (as-of **2026-06**): harness pin-able by commit SHA, autoresearch Tier B **5/5** on foam-pkm + frontend-a2ui skills; T3MP3ST_BLU3H4T (as-of **2026-07**): **8** defensive operator archetypes (MITRE D3FEND), **17**-technique AI red team detection, SCP/HITL governance gates.
 
 *Portfolio metrics SSOT:* [metrics.json](https://github.com/ManintheCrowds/media-ops-platform/blob/main/docs/portfolio/metrics.json) · refreshed `generated_at` via `refresh_metrics.ps1`
 
@@ -17,6 +17,7 @@ flowchart TB
   Intent[Human / Operator intent]
   OH[OpenHarness Guide]
   SCP[SCP Guard]
+  T3[T3MP3ST_BLU3H4T Defend]
   WT[moltbook_watchtower Watch]
   AF[Arc_Forge Compounding]
 
@@ -29,12 +30,14 @@ flowchart TB
   OH --> SCP
   SCP -->|gates tools| MOP
   SCP -->|gates tools| OG
+  SCP -->|gates agents| T3
+  T3 -.->|detect + respond| WT
   WT -.->|observe| SCP
   AF -.->|mirror| OH
   AF -.->|compound| OG
 ```
 
-These six repos are the proof set—harness → watch → platform → context → compounding → safety.
+These seven repos are the proof set—harness → safety → defend → watch → platform → context → compounding.
 
 ## Evaluate in ~10 minutes
 
@@ -42,20 +45,23 @@ These six repos are the proof set—harness → watch → platform → context �
 |------|------|----------------|
 | 1 | [OpenHarness](https://github.com/ManintheCrowds/OpenHarness) | `python scripts/verify_script_index.py` (from repo root) |
 | 2 | [SCP](https://github.com/ManintheCrowds/SCP) | `npx promptfoo eval` (see README § Testing) |
-| 3 | [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform) | README Quick start — API + stack smoke |
-| 4 | [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire) | `npm install && npm run dev` or [CI workflow](https://github.com/ManintheCrowds/OpenGrimoire/actions) |
-| 5 | [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge) | `pytest` (workflow_ui suite) |
+| 3 | [T3MP3ST_BLU3H4T](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T) | `npm install && npm run build` (see README § Quick Start) |
+| 4 | [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform) | README Quick start — API + stack smoke |
+| 5 | [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire) | `npm install && npm run dev` or [CI workflow](https://github.com/ManintheCrowds/OpenGrimoire/actions) |
+| 6 | [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge) | `pytest` (workflow_ui suite) |
 
 ## Case studies
 
 - **CaptionPipeline** — automated WhisperX → SCC captions across 9 feeds; as-of **2025-12**: 93.5%+ success, peaks 121 files/day → [portfolio kit](https://github.com/ManintheCrowds/media-ops-platform/tree/main/docs/portfolio/)
 - **SCP guardrail** (as-of **2026-06**) — 16/16 promptfoo injection/reversal probes before LLM context → [SCP README § Impact](https://github.com/ManintheCrowds/SCP/blob/main/README.md)
+- **T3MP3ST_BLU3H4T** (as-of **2026-07**) — autonomous blue team platform; 8 defensive operator archetypes mapped to MITRE D3FEND, 17-technique AI red team detection playbook, governance-first (SCP + org-intent + HITL gates); fork of [elder-plinius/T3MP3ST](https://github.com/elder-plinius/T3MP3ST) → [T3MP3ST_BLU3H4T README](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T)
 - **Agent harness eval** — as-of **2026-06**: Tier B 5/5 on foam-pkm and frontend-a2ui skills → OpenHarness + MiscRepos autoresearch harness
 
 ## Stack
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
@@ -69,11 +75,13 @@ These six repos are the proof set—harness → watch → platform → context �
 [![SCP CI](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml)
 [![media-ops tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)
 [![OpenGrimoire CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)
+[![T3MP3ST CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml)
 [![Arc_Forge tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml/badge.svg)](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml)
 
 ## Skills
 
 - Agent harnesses, handoffs, and intent-alignment gates
+- Autonomous blue team orchestration, AI red team detection, MITRE D3FEND-aligned defensive operators
 - Read-only observability and leak/injection analysis for agent networks
 - Local-first context graphs and human↔agent alignment workflows
 - LLM input safety (inspect, sanitize, contain, quarantine)
@@ -84,14 +92,21 @@ These six repos are the proof set—harness → watch → platform → context �
 | Project | One line | CI |
 |---------|----------|-----|
 | [OpenHarness](https://github.com/ManintheCrowds/OpenHarness) | Portable harness: context engineering, handoff flow, intent alignment | [![CI](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml) |
+| [T3MP3ST_BLU3H4T](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T) | Autonomous blue team platform — 8 D3FEND operators, AI red team detection, governance gates | [![CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml) |
 | [moltbook_watchtower](https://github.com/ManintheCrowds/moltbook_watchtower) | Read-only observability for agent networks (leak / injection / behavior) | — |
 | [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform) | **CaptionPipeline** + **Platform API** — video captions and homelab integration | [![tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml) |
 | [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire) | Local-first context graph and Sync Session alignment workspace | [![CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml) |
 | [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge) | Harness mirror + LLM-Wiki compounding in Obsidian | [![tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml/badge.svg)](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml) |
 | [SCP](https://github.com/ManintheCrowds/SCP) | Secure Contain Protect — MCP guardrail for LLM inputs (OWASP LLM01/LLM06) | [![CI](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml) |
 
-## Socials
+## Other projects
 
-Pending
+| Project | One line |
+|---------|----------|
+| [scp-mycelium-registry](https://github.com/ManintheCrowds/scp-mycelium-registry) | SCP shared threat registry — community threat signatures and IOC data |
+| [LangChainChatBot](https://github.com/ManintheCrowds/LangChainChatBot) | Local-first RAG over YouTube transcripts (LangChain, SQLite, sqlite-vec) |
+| [PrusaXL_Monitor](https://github.com/ManintheCrowds/PrusaXL_Monitor) | 3D printing observability — Flask API, PrusaLink/OctoPrint, PostgreSQL, Grafana |
+
+---
 
 Open an issue on any pinned repo for collaboration or questions.
