@@ -8,7 +8,7 @@ date: 2026-07-08
 human_approved_by: agent-tier-a-ship
 github_preview_checked: false
 notes: >-
-  Fallback legible hero (Tier A). Active profile hero is andre-schu-tier-b
-  (blocklet standard_shadow). Replaces 2026-07-08 fragment-graft experiment —
-  archived in MiscRepos .cursor/skills/shaded-unicode-banner/examples/
-max_width: 72
+  Fallback single-row hero (blocklet standard_shadow, same layout as tier-b).
+  Replaces 2026-07-08 fragment-graft experiment — archived in MiscRepos
+  .cursor/skills/shaded-unicode-banner/examples/
+max_width: 79
