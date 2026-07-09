@@ -1,0 +1,42 @@
+# Tier B candidates — blocklet v0.1.3 (Node port)
+# Generated: 2026-07-08
+# Note: native `cargo install blocklet` blocked (missing MSVC link.exe); output from
+#   T3MP3ST_BLU3H4T/scripts/shaded-banner/generate-tier-b-blocklet.mjs (faithful font.rs port)
+
+=== candidate: standard_shadow width 72 ===
+ █████╗ ███╗   ██╗██████╗ ██████╗ ███████╗
+██╔══██╗████╗  ██║██╔══██╗██╔══██╗██╔════╝
+███████║██╔██╗ ██║██║  ██║██████╔╝█████╗  
+██╔══██║██║╚██╗██║██║  ██║██╔══██╗██╔══╝  
+██║  ██║██║ ╚████║██████╔╝██║  ██║███████╗
+╚═╝  ╚═╝╚═╝  ╚═══╝╚═════╝ ╚═╝  ╚═╝╚══════╝
+                                          
+
+███████╗ ██████╗██╗  ██╗██╗   ██╗
+██╔════╝██╔════╝██║  ██║██║   ██║
+███████╗██║     ███████║██║   ██║
+╚════██║██║     ██╔══██║██║   ██║
+███████║╚██████╗██║  ██║╚██████╔╝
+╚══════╝ ╚═════╝╚═╝  ╚═╝ ╚═════╝ 
+                                
+
+=== candidate: standard_solid width 72 ===
+ █████  ███    ██ ██████  ██████  ███████ 
+██   ██ ████   ██ ██   ██ ██   ██ ██      
+███████ ██ ██  ██ ██   ██ ██████  █████   
+██   ██ ██  ██ ██ ██   ██ ██   ██ ██      
+██   ██ ██   ████ ██████  ██   ██ ███████ 
+                                          
+                                          
+
+███████  ██████ ██   ██ ██    ██ 
+██      ██      ██   ██ ██    ██ 
+███████ ██      ███████ ██    ██ 
+     ██ ██      ██   ██ ██    ██ 
+███████  ██████ ██   ██  ██████  
+                                 
+                                
+
+=== selection notes ===
+- standard_shadow: box-drawing style; nearly identical to Tier A (figlet ANSI Shadow).
+- standard_solid: Unicode full-block (█) fill — best legibility candidate for Tier B.

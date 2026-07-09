@@ -1,0 +1,14 @@
+id: andre-schu-tier-a
+tier: A
+text: "ANDRE SCHU"
+artifact: andre-schu-tier-a.txt
+source: in-repo
+generator: figlet ANSI Shadow via T3MP3ST_BLU3H4T/scripts/shaded-banner/generate-tier-a.mjs
+date: 2026-07-08
+human_approved_by: agent-tier-a-ship
+github_preview_checked: false
+notes: >-
+  Fallback legible hero (Tier A). Active profile hero is andre-schu-tier-b
+  (blocklet standard_shadow). Replaces 2026-07-08 fragment-graft experiment —
+  archived in MiscRepos .cursor/skills/shaded-unicode-banner/examples/
+max_width: 72
