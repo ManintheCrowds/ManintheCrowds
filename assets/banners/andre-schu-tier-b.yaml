@@ -10,5 +10,6 @@ github_preview_checked: true
 max_width: 72
 notes: >-
   Selected standard_shadow from andre-schu-tier-b-candidates.txt after 3-second
-  read test (AskQuestion). Native blocklet via cargo install blocked (missing
-  link.exe); output from T3MP3ST_BLU3H4T/scripts/shaded-banner/generate-tier-b-blocklet.mjs.
+  read test (AskQuestion). Live README confirmed on GitHub main (d68b7d8) 2026-07-09.
+  Native blocklet via cargo install blocked (missing link.exe); output from
+  T3MP3ST_BLU3H4T/scripts/shaded-banner/generate-tier-b-blocklet.mjs.
