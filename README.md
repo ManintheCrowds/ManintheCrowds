@@ -107,6 +107,8 @@ These seven repos are the proof set—harness → safety → defend → watch �
 
 
 
+_OpenGrimoire default branch is master (not main)._
+
 ## Pinned work
 
 
@@ -114,7 +116,7 @@ These seven repos are the proof set—harness → safety → defend → watch �
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | [OpenHarness](https://github.com/ManintheCrowds/OpenHarness)                 | Portable harness: context engineering, handoff flow, intent alignment                       | [CI](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml)                 |
 | [T3MP3ST_BLU3H4T](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T)         | Autonomous blue team platform — 8 D3FEND operators, AI red team detection, governance gates | [CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml)             |
-| [moltbook_watchtower](https://github.com/ManintheCrowds/moltbook_watchtower) | Read-only observability for agent networks (leak / injection / behavior)                    | —                                                                                            |
+| [moltbook_watchtower](https://github.com/ManintheCrowds/moltbook_watchtower) | Read-only observability for agent networks (leak / injection / behavior)                    | [Tests](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml)   |
 | [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform)   | **CaptionPipeline** + **Platform API** — video captions and homelab integration             | [tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)    |
 | [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire)               | Local-first context graph and Sync Session alignment workspace                              | [CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)                |
 | [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge)                     | Harness mirror + LLM-Wiki compounding in Obsidian                                           | [tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml) |
