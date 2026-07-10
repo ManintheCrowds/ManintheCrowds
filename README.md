@@ -77,24 +77,25 @@ These seven repos are the proof set—harness → safety → defend → watch �
 
 ## Stack
 
-[Python](https://www.python.org/)
-[TypeScript](https://www.typescriptlang.org/)
-[Node.js](https://nodejs.org/)
-[Next.js](https://nextjs.org/)
-[FastAPI](https://fastapi.tiangolo.com/)
-[PostgreSQL](https://www.postgresql.org/)
-[Docker](https://www.docker.com/)
-[MCP](https://modelcontextprotocol.io/)
-[Prometheus](https://prometheus.io/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+[![MCP](https://img.shields.io/badge/MCP-30333a?style=for-the-badge)](https://modelcontextprotocol.io/)
+[![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)](https://prometheus.io/)
 
 ## CI (pinned proof set)
 
-[OpenHarness CI](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml)
-[SCP CI](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml)
-[media-ops tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)
-[OpenGrimoire CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)
-[T3MP3ST CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml)
-[Arc_Forge tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml)
+[![OpenHarness CI](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml)
+[![SCP CI](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml)
+[![media-ops tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)
+[![OpenGrimoire CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)
+[![T3MP3ST CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml)
+[![Arc_Forge tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml/badge.svg)](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml)
+[![moltbook tests](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml)
 
 ## Skills
 
@@ -114,13 +115,13 @@ _OpenGrimoire default branch is master (not main)._
 
 | Project                                                                      | One line                                                                                    | CI                                                                                           |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
-| [OpenHarness](https://github.com/ManintheCrowds/OpenHarness)                 | Portable harness: context engineering, handoff flow, intent alignment                       | [CI](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml)                 |
-| [T3MP3ST_BLU3H4T](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T)         | Autonomous blue team platform — 8 D3FEND operators, AI red team detection, governance gates | [CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml)             |
-| [moltbook_watchtower](https://github.com/ManintheCrowds/moltbook_watchtower) | Read-only observability for agent networks (leak / injection / behavior)                    | [Tests](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml)   |
-| [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform)   | **CaptionPipeline** + **Platform API** — video captions and homelab integration             | [tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)    |
-| [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire)               | Local-first context graph and Sync Session alignment workspace                              | [CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)                |
-| [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge)                     | Harness mirror + LLM-Wiki compounding in Obsidian                                           | [tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml) |
-| [SCP](https://github.com/ManintheCrowds/SCP)                                 | Secure Contain Protect — MCP guardrail for LLM inputs (OWASP LLM01/LLM06)                   | [CI](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml)                         |
+| [OpenHarness](https://github.com/ManintheCrowds/OpenHarness)                 | Portable harness: context engineering, handoff flow, intent alignment                       | [![CI](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenHarness/actions/workflows/ci.yml)                 |
+| [T3MP3ST_BLU3H4T](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T)         | Autonomous blue team platform — 8 D3FEND operators, AI red team detection, governance gates | [![CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml)             |
+| [moltbook_watchtower](https://github.com/ManintheCrowds/moltbook_watchtower) | Read-only observability for agent networks (leak / injection / behavior)                    | [![Tests](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml)   |
+| [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform)   | **CaptionPipeline** + **Platform API** — video captions and homelab integration             | [![tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)    |
+| [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire)               | Local-first context graph and Sync Session alignment workspace                              | [![CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)                |
+| [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge)                     | Harness mirror + LLM-Wiki compounding in Obsidian                                           | [![tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml/badge.svg)](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml) |
+| [SCP](https://github.com/ManintheCrowds/SCP)                                 | Secure Contain Protect — MCP guardrail for LLM inputs (OWASP LLM01/LLM06)                   | [![CI](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml)                         |
 
 
 

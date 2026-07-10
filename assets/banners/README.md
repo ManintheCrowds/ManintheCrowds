@@ -2,6 +2,8 @@
 
 Static SSOT for GitHub profile README hero blocks. **Do not** edit README banner inline — update artifact here, then copy to [README.md](../../README.md).
 
+Profile README uses shields.io + GitHub Actions `badge.svg` for Stack and CI sections — do not replace with plain links without explicit operator approval.
+
 ## Schema
 
 Each banner pair:
