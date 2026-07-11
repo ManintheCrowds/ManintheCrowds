@@ -21,6 +21,7 @@ Sidecar fields: `id`, `tier` (A|B), `text`, `artifact`, `source`, `generator`, `
 |----|------|--------|-------|
 | `andre-schu-tier-a` | A | **fallback** | figlet ANSI Shadow — legible ANDRE + SCHU |
 | `andre-schu-tier-b` | B | **active** | blocklet `standard_shadow` — operator-approved 2026-07-08 |
+| `scp-mycelium-tier-a` | A | **external SSOT** | Lives in [scp-mycelium-registry/assets/banners](https://github.com/ManintheCrowds/scp-mycelium-registry/tree/main/assets/banners) — do not duplicate here |
 
 ## Workflow
 
