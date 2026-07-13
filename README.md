@@ -28,7 +28,7 @@ flowchart TB
   SCP[SCP Guard]
   T3[T3MP3ST_BLU3H4T Defend]
   WT[moltbook_watchtower Watch]
-  AF[Arc_Forge Compounding]
+  AF[arc-forge-wiki Compounding]
 
   subgraph build [Build]
     MOP[media-ops-platform Platform]
@@ -60,7 +60,7 @@ These seven repos are the proof set—harness → safety → defend → watch �
 | 3              | [T3MP3ST_BLU3H4T](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T)         | `npm install && npm run build` (see README § Quick Start)                                             |
 | 4              | [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform)   | README Quick start — API + stack smoke                                                                |
 | 5              | [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire)               | `npm install && npm run dev` or [CI workflow](https://github.com/ManintheCrowds/OpenGrimoire/actions) |
-| 6              | [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge)                     | `pytest` (workflow_ui suite)                                                                          |
+| 6              | [arc-forge-wiki](https://github.com/ManintheCrowds/arc-forge-wiki)           | See README Quickstart — `cd ObsidianVault && python -m pytest scripts/tests/ -v --tb=short --ignore=scripts/tests/performance_benchmarks.py` |
 | 7 *(optional)* | [moltbook_watchtower](https://github.com/ManintheCrowds/moltbook_watchtower) | README + analyzer smoke (read-only observability)                                                     |
 
 
@@ -94,7 +94,7 @@ These seven repos are the proof set—harness → safety → defend → watch �
 [![media-ops tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)
 [![OpenGrimoire CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)
 [![T3MP3ST CI](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/T3MP3ST_BLU3H4T/actions/workflows/ci.yml)
-[![Arc_Forge tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml/badge.svg)](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml)
+[![arc-forge-wiki tests](https://github.com/ManintheCrowds/arc-forge-wiki/actions/workflows/scripts_tests.yml/badge.svg)](https://github.com/ManintheCrowds/arc-forge-wiki/actions/workflows/scripts_tests.yml)
 [![moltbook tests](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml)
 
 ## Skills
@@ -120,7 +120,7 @@ _OpenGrimoire default branch is master (not main)._
 | [moltbook_watchtower](https://github.com/ManintheCrowds/moltbook_watchtower) | Read-only observability for agent networks (leak / injection / behavior)                    | [![Tests](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/moltbook_watchtower/actions/workflows/tests.yml)   |
 | [media-ops-platform](https://github.com/ManintheCrowds/media-ops-platform)   | **CaptionPipeline** + **Platform API** — video captions and homelab integration             | [![tests](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml/badge.svg)](https://github.com/ManintheCrowds/media-ops-platform/actions/workflows/tests.yml)    |
 | [OpenGrimoire](https://github.com/ManintheCrowds/OpenGrimoire)               | Local-first context graph and Sync Session alignment workspace                              | [![CI](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/OpenGrimoire/actions/workflows/ci.yml)                |
-| [Arc_Forge](https://github.com/ManintheCrowds/Arc_Forge)                     | Harness mirror + LLM-Wiki compounding in Obsidian                                           | [![tests](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml/badge.svg)](https://github.com/ManintheCrowds/Arc_Forge/actions/workflows/workflow_ui_tests.yml) |
+| [arc-forge-wiki](https://github.com/ManintheCrowds/arc-forge-wiki)           | Public sterile LLM-Wiki + Vault-meta + scripts extract                                      | [![tests](https://github.com/ManintheCrowds/arc-forge-wiki/actions/workflows/scripts_tests.yml/badge.svg)](https://github.com/ManintheCrowds/arc-forge-wiki/actions/workflows/scripts_tests.yml) |
 | [SCP](https://github.com/ManintheCrowds/SCP)                                 | Secure Contain Protect — MCP guardrail for LLM inputs (OWASP LLM01/LLM06)                   | [![CI](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml/badge.svg)](https://github.com/ManintheCrowds/SCP/actions/workflows/ci.yml)                         |
 
 
