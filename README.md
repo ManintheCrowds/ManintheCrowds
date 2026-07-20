@@ -46,7 +46,7 @@ I build tools that help humans stay in control of AI systems: clear handoffs, in
 | Project | One line |
 |---------|----------|
 | [ENTHEA](https://github.com/ManintheCrowds/ENTHEA) | Fork of Pliny’s visualizer — our focus is Muse EEG as I/O (features-only seam; live hardware still commissioning) |
-| [eeg-connection-hub](https://github.com/ManintheCrowds/eeg-connection-hub) | LAN-first multi-stream Muse feature broker (BlueMuse LSL in → ENTHEA-compatible WebSocket out; synthetic-tested beta) |
+| [eeg-connection-hub](https://github.com/ManintheCrowds/eeg-connection-hub) | LAN-first multi-stream EEG feature broker — LSL in, derived features out, multi-app WebSocket fan-out (synthetic-tested beta) |
 
 ## How they connect
 
@@ -114,6 +114,7 @@ Also in the proof narrative (not all pinned in the UI): [T3MP3ST_BLU3H4T](https:
 | [LangChainChatBot](https://github.com/ManintheCrowds/LangChainChatBot) | Local-first RAG over YouTube transcripts |
 | [PrusaXL_Monitor](https://github.com/ManintheCrowds/PrusaXL_Monitor) | 3D printing observability (Flask, PrusaLink, Grafana) |
 | [ENTHEA](https://github.com/ManintheCrowds/ENTHEA) | Fork of [elder-plinius/ENTHEA](https://github.com/elder-plinius/ENTHEA) — EEG headset as I/O experiment |
+| [eeg-connection-hub](https://github.com/ManintheCrowds/eeg-connection-hub) | LAN-first multi-stream EEG feature broker — LSL in, derived features out, multi-app WebSocket fan-out |
 
 ## Stack
 
